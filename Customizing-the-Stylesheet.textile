@@ -4,6 +4,8 @@ h2. Location:
 * On XP: C:\Documents and Settings\YOUR_USER_NAME\Local Settings\Application Data\Google\Chrome\User Data\Default\Extensions\EXTENSION_ID\1.2\style.css
 * On Vista: ?
 * On Windows 7: ?
+* On Linux with Chromium: ~/.config/chromium/Default/Extensions/EXTENSION_ID/1.2/style.css
+* On Linux with Chrome: ~/.config/google-chrome/Default/Extensions/EXTENSION_ID/1.2/style.css
 
 h2. Seeing Your Changes
 
