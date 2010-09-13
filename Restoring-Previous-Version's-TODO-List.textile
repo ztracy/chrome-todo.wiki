@@ -1,0 +1,11 @@
+If the new version installs with a different extension ID, you'll lose your old TODO list. Here's how to get it back:
+
+1) Make note of the old extension ID under the extension manager
+2) Make note of the new extension ID
+3) Shut down Chrome
+4) Go to where Google stores your todo data; on XP this is C:\Documents and Settings\YOUR_USER_NAME\Local Settings\Application Data\Google\Chrome\User Data\Default\Local Storage (Vista/7 is different, I'm sure)
+5) Add ".bak" to  the file "chrome-extension_(new extension ID)_0.localstorage"  (just in case)
+6) Add ".bak" to the file "chrome-extension_(old extension ID)_0.localstorage" (again, just in case)
+7) Copy & Paste the file with the old extension ID
+8) Rename the copy to "chrome-extension_(new extension ID)_0.localstorage"
+9) Restart Chrome; your previous TODO list should be back.
