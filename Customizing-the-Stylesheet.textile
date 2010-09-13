@@ -1,0 +1,139 @@
+If you're familiar with CSS, you can customize the stylesheet used by the plugin. You'll need the extension ID of the plugin, available on the extensions page.
+
+h2. Location:
+* On XP: C:\Documents and Settings\YOUR_USER_NAME\Local Settings\Application Data\Google\Chrome\User Data\Default\Extensions\EXTENSION_ID\1.2\style.css
+* On Vista: ?
+* On Windows 7: ?
+
+h2. Seeing Your Changes
+
+Once you edit the file, you should be able to see your changes when you open a new tab. If you don't see your changes, try disabling and then re-enabling the extension.
+
+h2. Sample Stylesheets
+
+Some sample stylesheets you can use to get a start. (Applicable only to the version indicated)
+
+h3. Version 1.2
+
+h4. Fluid Width and Smaller Type (creator: Kerri Shotts)
+
+<pre>
+      #todo {
+        width: 75%;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      h1 {
+        font-family:Georgia,'Times New Roman',Times,serif;
+        font-size: 36px;
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid #000;
+        height: 40px;
+      }
+
+      #list, .container {
+        width: 90%;
+        margin: 0 auto;
+        list-style-position: inside;
+        font-weight: bold;
+        font-family: 'Helvetica','Arial',sans-serif;
+        list-style: none;
+        font-size: 20px;
+      }
+
+      #list li:before {
+        font-weight: normal;
+      }
+
+      #list li {
+        text-align: left;
+        height: 35px;
+        padding-bottom: 5px;
+        position: relative;
+      }
+
+
+      #list li, #next {
+        height: 35px;
+        font-family: Helvetica, Arial, sans-serif;
+        white-space: nowrap;
+        font-weight: bold;
+      }
+
+      input {
+        font-family: Helvetica, Arial, sans-serif;
+        font-weight: bold;
+      }
+
+      .widgets {
+        display: none;
+        float: right;
+      }
+
+      .up {
+        margin-right: -27px;
+        font-size: 20px;
+        display: block;
+        cursor: pointer;        
+      }
+
+      .down {
+        font-size: 20px;
+        margin-top: -13px;
+        display: block;
+        cursor: pointer;        
+      }
+
+      .content {
+        display: inline-block;
+        text-overflow: ellipsis;
+        overflow: hidden;
+      }
+
+      .remove {
+        margin-top: -38px;
+        margin-left: 20px;
+        display: block;
+        cursor: pointer;        
+      }
+
+      .item:hover > .widgets {
+        display: block;
+        position: absolute;
+        top: 1px;
+        right: 0px;
+      }
+
+      #list > li:first-child .up, #list > li:nth-last-child(2) .down {
+      }
+
+      .edit {
+        font-size: 22px;
+        margin-top: -3px;
+        margin-left: -3px;
+        height: 35px;
+        width: 95%;
+        border: 1px solid #eee;
+      }
+
+      .title-edit {
+        height: 60px;
+        font-family:Georgia,'Times New Roman',Times,serif;
+        text-align: center;
+        font-size: 55px;
+        border: 1px solid #eee;
+        margin-top: -2px;
+      }
+
+      .drag {
+        cursor: move;
+      }
+
+      .drag, .fake-drag {
+        margin-left: -5px;
+        padding-right: 5px;
+        cursor: move;
+      }
+</pre>
