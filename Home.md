@@ -1,1 +1,0 @@
-Welcome to the chrome-todo wiki!
